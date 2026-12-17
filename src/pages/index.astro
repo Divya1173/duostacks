@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Profile from '../components/Profile.astro';
+const profile = await getEntry('profiles', 'divya-mohan');
+if (!profile) throw new Error('Homepage profile divya-mohan was not found.');
+---
+<Base title={`${profile.data.name} — DevOps, Cloud & SRE | DuoStacks`} description={profile.data.summary}><Profile profile={profile} home /></Base>
