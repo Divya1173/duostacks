@@ -29,7 +29,7 @@ The deployment downloads the exact `dist/` artifact from the validation job. It 
 
    Enter the values directly in GitHub settings; do not commit them or paste them into documentation.
 4. Commit and push the project to `main`, or merge a pull request. Open the **Actions → Website CI and Cloudflare deployment** run to watch checks and deployment. You can also use **Run workflow** with `main` selected.
-5. After the first successful deployment, open the `duostacks` Worker in Cloudflare and check its `workers.dev` address.
+5. After the first successful deployment, open the `duostacks` Worker in Cloudflare. Its `workers.dev` address is disabled by `workers_dev` in `wrangler.jsonc`, so the site is reachable once the custom domain is attached.
 6. Add `duostacks.dev` under **Settings → Domains & Routes → Add → Custom Domain**. Cloudflare provisions the DNS record and certificate. Configure a redirect from `www.duostacks.dev` preserving path and query if you want the www hostname too. [Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
 7. Check the homepage, resume, print dialog, and a nonexistent route on the public domain.
 
