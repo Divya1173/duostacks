@@ -1,0 +1,10 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Resume from '../../../components/Resume.astro';
+export async function getStaticPaths() {
+  return (await getCollection('profiles')).map(profile => ({ params: { slug: profile.id }, props: { profile } }));
+}
+const { profile } = Astro.props;
+---
+<Base title={`${profile.data.name} — Resume | DuoStacks`} description={`Experience, skills, and qualifications of ${profile.data.name}. ${profile.data.summary}`} canonical={profile.id === 'divya-mohan' ? '/resume/' : undefined}><Resume profile={profile} /></Base>

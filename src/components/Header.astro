@@ -1,0 +1,12 @@
+---
+interface Props { profilePath?: string; resumePath?: string; active?: 'work' | 'resume'; }
+const { profilePath = '/', resumePath = '/resume/', active } = Astro.props;
+---
+<header class="site-header container">
+  <a class="brand" href="/" aria-label="DuoStacks home">duostacks</a>
+  <nav aria-label="Main navigation">
+    <a href={`${profilePath}#work`} aria-current={active === 'work' ? 'page' : undefined}>Work</a>
+    <a href={resumePath} aria-current={active === 'resume' ? 'page' : undefined}>Resume</a>
+    <a href={`${profilePath}#contact`}>Contact</a>
+  </nav>
+</header>

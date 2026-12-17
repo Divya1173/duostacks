@@ -1,0 +1,19 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+interface Props {
+  certificate: CollectionEntry<'profiles'>['data']['certifications'][number];
+}
+const { certificate: cert } = Astro.props;
+const endYear = cert.period?.match(/\d{4}$/)?.[0];
+---
+<article class="certification">
+  {cert.issuer && <p class="certificate-issuer">{cert.issuer}</p>}
+  <h3>{cert.name}</h3>
+  {(cert.period || cert.status === 'previous') && <p class="certificate-period">{cert.period}{cert.status === 'previous' && `${cert.period ? ' · ' : ''}Previously earned${endYear ? `; listed validity ended in ${endYear}` : ''}`}</p>}
+  {cert.credentialId && <p class="certificate-id">Credential ID: <span>{cert.credentialId}</span></p>}
+  {(cert.credentialUrl || cert.certificateFile) && <div class="certificate-links">
+    {cert.credentialUrl && <a class="text-link" href={cert.credentialUrl} target="_blank" rel="noopener noreferrer">Verify credential <Icon name="arrow" /><span class="sr-only"> for {cert.name} (opens in a new tab)</span></a>}
+    {cert.certificateFile && <a class="text-link" href={cert.certificateFile} target="_blank" rel="noopener noreferrer">View certificate <Icon name="arrow" /><span class="sr-only"> for {cert.name} (opens in a new tab)</span></a>}
+  </div>}
+</article>

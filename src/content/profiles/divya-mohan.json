@@ -1,0 +1,236 @@
+{
+  "name": "Divya Mohan",
+  "initials": "DM",
+  "headline": "DevOps · Cloud Engineer · SRE",
+  "heroTitle": "Divya Mohan runs the whole stack.",
+  "summary": "I build and automate cloud infrastructure across AWS and Google Cloud, with a focus on Kubernetes, repeatable deployments, and operational resilience.",
+  "tagline": "Infrastructure as code. Reliability by design.",
+  "experienceIntro": "From delivery pipelines to cloud platforms, connecting infrastructure with the teams who depend on it.",
+  "contactIntro": "Have a role, a cloud challenge, or an idea to exchange? I’d be glad to hear from you.",
+  "email": "thakurdivya.mohan@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/divya-mohan-57b376153/",
+  "projects": [
+    {
+      "title": "From ECS to EKS",
+      "metric": "75%",
+      "category": "Platform engineering",
+      "description": "A Kubernetes migration that reduced system upgrade time by 75% and eliminated upgrade downtime.",
+      "context": "Seclore · Professional experience",
+      "details": [
+        "Led the migration of Seclore Online from ECS to EKS.",
+        "Decoupled automation and web applications, improving the release cycle by 30%."
+      ]
+    },
+    {
+      "title": "Automation at scale",
+      "metric": "900+",
+      "category": "Cloud operations",
+      "description": "Streamlined automation for 900–1,000 containers across EKS, EC2, and ECS Fargate.",
+      "context": "Seclore · Professional experience",
+      "details": [
+        "Used Jenkins, Python CDK, and CloudFormation to orchestrate container infrastructure and optimize resource allocation.",
+        "Provisioned repeatable AWS and GCP infrastructure using Terraform and Terragrunt."
+      ]
+    },
+    {
+      "title": "Ready for recovery",
+      "metric": "5 min",
+      "category": "Operational resilience",
+      "description": "Disaster recovery automation supporting an 8-hour recovery time objective and a 5-minute recovery point objective.",
+      "context": "Seclore · Professional experience",
+      "details": [
+        "Established automated disaster recovery processes for critical production applications.",
+        "Built recovery processes around defined RTO and RPO objectives."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Seclore Technology Pvt. Ltd.",
+      "period": "Sep 2022 – Present",
+      "summary": "Cloud infrastructure, Kubernetes platforms, delivery automation, and operational resilience.",
+      "highlights": [
+        "Designed AWS infrastructure with Terraform and Terragrunt, covering VPCs, EKS, S3, CloudFront, Route 53, and IAM.",
+        "Provisioned GCP infrastructure with Terraform, including GKE, Cloud KMS, IAM, Workload Identity Pools, and networking.",
+        "Streamlined automation for 900–1,000 containers across EKS, EC2, and ECS Fargate.",
+        "Established disaster recovery automation with an 8-hour RTO and 5-minute RPO.",
+        "Led the ECS-to-EKS migration, reducing system upgrade time by 75% and eliminating upgrade downtime.",
+        "Used AI-assisted development tools to improve engineering productivity and accelerate feature delivery."
+      ]
+    },
+    {
+      "company": "Infosys Ltd.",
+      "period": "Nov 2020 – Sep 2022",
+      "summary": "CI/CD, serverless data processing, cloud provisioning, and centralized logging.",
+      "highlights": [
+        "Built CI/CD pipelines for Spring Boot applications and ETL Lambdas using CloudFormation.",
+        "Integrated SonarQube with CodeBuild and OpenSearch with CloudWatch Logs, reducing debugging time by 50%.",
+        "Developed Python AWS Lambda functions for ETL processing using boto3.",
+        "Provisioned networking, RDS, CI/CD, and Lambda across development, UAT, and production; deployed frontends on S3 and containerized backends on ECS.",
+        "Implemented encryption features in Angular/Ionic frontends and Spring Boot backends."
+      ]
+    },
+    {
+      "company": "NEC Technologies",
+      "period": "Jun 2019 – Aug 2019",
+      "summary": "Computer vision development with Python, OpenCV, and Dlib.",
+      "highlights": [
+        "Collaborated with a team of 10 to detect and extract images and store them in a database."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Cloud platforms",
+      "label": "Cloud",
+      "summary": "AWS and Google Cloud, provisioned the same repeatable way with Terraform and Terragrunt.",
+      "items": [
+        "AWS",
+        "Google Cloud",
+        "EKS",
+        "ECS",
+        "EC2",
+        "Lambda",
+        "GKE",
+        "Cloud Run",
+        "RDS",
+        "Cloud SQL",
+        "S3",
+        "CloudFront",
+        "Route 53",
+        "DynamoDB",
+        "SQS",
+        "Pub/Sub",
+        "IAM",
+        "KMS"
+      ]
+    },
+    {
+      "category": "Infrastructure & containers",
+      "label": "Containers",
+      "summary": "Led the move from ECS to EKS. Upgrades take 75% less time, with no upgrade downtime.",
+      "items": [
+        "Terraform",
+        "Terragrunt",
+        "CloudFormation",
+        "AWS CDK",
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "Kustomize",
+        "Ansible"
+      ]
+    },
+    {
+      "category": "Delivery & observability",
+      "label": "Delivery",
+      "summary": "Pipelines that ship, and logs that explain. Connecting OpenSearch, CloudWatch Logs and SonarQube cut debugging time by 50%.",
+      "items": [
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI",
+        "Woodpecker",
+        "CodeBuild",
+        "Prometheus",
+        "Grafana",
+        "CloudWatch",
+        "OpenSearch"
+      ]
+    },
+    {
+      "category": "Code & tooling",
+      "label": "Code",
+      "summary": "Python Lambda functions for ETL, and Python CDK for container orchestration.",
+      "items": [
+        "Python",
+        "Bash",
+        "SQL",
+        "Groovy",
+        "Git",
+        "Linux",
+        "Trivy",
+        "Snyk",
+        "SonarQube",
+        "AWS Bedrock",
+        "Cursor",
+        "Claude",
+        "Gemini"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Cloud Professional Cloud Architect",
+      "period": "2026–2029",
+      "status": "current",
+      "issuer": "Google Cloud"
+    },
+    {
+      "name": "Google Cloud Associate Cloud Engineer",
+      "period": "2026–2029",
+      "status": "current",
+      "issuer": "Google Cloud"
+    },
+    {
+      "name": "AWS Certified Developer – Associate",
+      "period": "2022–2025",
+      "status": "previous",
+      "issuer": "Amazon Web Services"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "period": "2022–2025",
+      "status": "previous",
+      "issuer": "Amazon Web Services"
+    },
+    {
+      "name": "CodeChef CCDSAP Foundation · 100/100",
+      "status": "earned",
+      "issuer": "CodeChef"
+    },
+    {
+      "name": "Design and Analysis of Algorithms · NPTEL, IIT Madras · 68/100",
+      "status": "earned",
+      "issuer": "NPTEL · IIT Madras"
+    },
+    {
+      "name": "Programming, Data Structures and Algorithms Using Python · NPTEL, IIT Madras · 74/100",
+      "status": "earned",
+      "issuer": "NPTEL · IIT Madras"
+    },
+    {
+      "name": "Python Programmer · InfyTQ, Infosys",
+      "status": "earned",
+      "issuer": "Infosys"
+    }
+  ],
+  "education": [
+    {
+      "qualification": "B.Tech · Computer Science",
+      "institution": "Dr. A. P. J. Abdul Kalam Technical University, Lucknow",
+      "period": "2016–2020",
+      "result": "CGPA 8.19/10"
+    },
+    {
+      "qualification": "Senior Secondary · Class XII",
+      "institution": "J.M.S, Dehradun",
+      "period": "2015–2016",
+      "result": "75%"
+    },
+    {
+      "qualification": "Secondary · Class X",
+      "institution": "J.M.S, Dehradun",
+      "period": "2013–2014",
+      "result": "CGPA 9.0/10"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Comparison of Computer Vision Techniques for Drowsiness Detection While Driving",
+      "detail": "ICDICI 2020 · Springer / SCADCET"
+    }
+  ],
+  "achievements": [
+    "Winner · AWS GameDay ‘Going Serverless’, Mumbai Edition"
+  ]
+}
