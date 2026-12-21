@@ -101,7 +101,7 @@ svg{flex-shrink:0;vertical-align:middle}
 .resume-heading h1{font-size:3rem;margin-block:10px}
 .resume-role{font-size:1.1rem;color:var(--accent)}
 .resume-contact{display:flex;gap:25px;flex-wrap:wrap;font-size:1rem;margin-top:13px}
-.resume-contact a:last-child{display:inline-flex;align-items:center;gap:6px}
+.resume-contact a:not(:first-child){display:inline-flex;align-items:center;gap:6px}
 .resume-contact svg{width:15px;height:15px}
 .resume-summary{color:var(--muted);max-width:760px;margin-top:22px}
 .resume-section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:30px;border-top:1px solid var(--line);padding-block:28px;scroll-margin-top:24px}
@@ -146,7 +146,7 @@ svg{flex-shrink:0;vertical-align:middle}
   .resume-heading .eyebrow{display:none}
   .resume-role{font-size:11pt}
   .resume-contact{font-size:9pt;margin-top:8px}
-  .resume-contact a[href*="linkedin"]::after{content:': ' attr(href);font-size:8pt}
+  .resume-contact a:not(:first-child)::after{content:': ' attr(href);font-size:8pt}
   .resume-contact svg{display:none}
   .resume-summary{margin-top:12px;font-size:9pt}
   .resume-section{display:block;padding-block:15px;break-inside:auto}
