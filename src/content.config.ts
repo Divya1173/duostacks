@@ -15,6 +15,7 @@ const profiles = defineCollection({
     contactIntro: z.string(),
     email: z.email(),
     linkedin: z.url({ protocol: /^https$/ }),
+    github: z.url({ protocol: /^https$/ }).optional(),
     projects: z.array(z.object({ title: z.string(), metric: z.string().max(8).optional(), category: z.string(), description: z.string(), context: z.string(), details: z.array(z.string()) })),
     experience: z.array(z.object({ company: z.string(), period: z.string(), summary: z.string(), highlights: z.array(z.string()) })),
     skills: z.array(z.object({ category: z.string(), label: z.string().max(12), summary: z.string(), items: z.array(z.string()) })),
